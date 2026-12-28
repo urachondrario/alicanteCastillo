@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Gobierno declara el Castillo de Santa Bárbara nueva residencia oficial de la Presidencia y sustituye a La Moncloa</title>
+  <meta property="og:title" content="El Gobierno declara el Castillo de Santa Bárbara nueva residencia oficial">
+  <meta property="og:description" content="El Real Decreto-ley 14/2026 busca garantizar la continuidad habitacional de los actuales inquilinos del complejo madrileño y trasladará las reuniones a Alicante.">
+  <meta property="og:image" content="infografia.jpg">
+  <meta property="og:type" content="article">
+  <style>
+    :root {
+      --primary: #0f2942;
+      --accent: #c0262d;
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #616e7c;
+      --border: #d9e2ec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .topbar {
+      background-color: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      padding: 6px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    header {
+      background-color: var(--surface);
+      border-bottom: 3px solid var(--primary);
+      padding: 18px 16px 12px;
+      text-align: center;
+    }
+    .masthead {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 6vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+    .masthead-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .ticker {
+      background-color: var(--accent);
+      color: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 24px auto;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 24px;
+    }
+    @media (max-width: 820px) {
+      .container { grid-template-columns: 1fr; }
+    }
+    article, aside .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 24px;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.04);
+    }
+    .kicker {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.6rem, 4vw, 2.35rem);
+      line-height: 1.2;
+      color: #102a43;
+      margin-bottom: 14px;
+    }
+    .subtitle {
+      font-size: 1.12rem;
+      color: var(--muted);
+      line-height: 1.48;
+      margin-bottom: 18px;
+      border-left: 3px solid var(--accent);
+      padding-left: 12px;
+    }
+    .meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 10px 0 18px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    figure { margin: 0 0 22px; }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    figcaption {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+    .article-body p {
+      font-size: 1.04rem;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+    .article-body h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.38rem;
+      color: var(--primary);
+      margin: 26px 0 10px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0 12px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .btn {
+      border: none;
+      border-radius: 4px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-wp { background: #25D366; color: #fff; }
+    .tags {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    aside .card { margin-bottom: 20px; padding: 18px; }
+    aside h3 {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+    .trending { list-style: none; }
+    .trending li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      line-height: 1.35;
+    }
+    .trending li:last-child { border-bottom: none; }
+    .trending span {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 800;
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    footer {
+      background: var(--primary);
+      color: #cbd2d9;
+      text-align: center;
+      padding: 20px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.8rem;
+      margin-top: 32px;
+    }
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(16, 42, 67, 0.72);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal {
+      background: #fff;
+      max-width: 460px;
+      width: 100%;
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .modal h2 { color: var(--accent); font-size: 1.6rem; margin-bottom: 10px; }
+    .modal p { color: var(--text); margin-bottom: 18px; font-size: 0.98rem; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>Edición Alicante &amp; Nacional</span>
+    <span>Lunes, 28 de diciembre de 2026</span>
+  </div>
+  <header>
+    <div class="masthead">EL MEDITERRÁNEO</div>
+    <div class="masthead-sub">Diario Digital de Información General</div>
+  </header>
+  <div class="ticker">
+    ÚLTIMA HORA &bull; El Consejo de Ministros aprueba el Real Decreto-ley 14/2026 para trasladar la residencia oficial de la Presidencia al Castillo de Santa Bárbara
+  </div>
+
+  <main class="container">
+    <article>
+      <div class="kicker">España &bull; Política</div>
+      <h1>El Gobierno declara el Castillo de Santa Bárbara nueva residencia oficial de la Presidencia y sustituye a La Moncloa</h1>
+      <p class="subtitle">El decreto ley busca &ldquo;garantizar la continuidad habitacional&rdquo; de los actuales inquilinos del complejo madrileño y trasladará las reuniones del Consejo de Ministros a Alicante a partir de febrero.</p>
+      <div class="meta">
+        <span><strong>Redacción</strong> | Alicante</span>
+        <span>28 de diciembre de 2026 &bull; 08:15 CET &bull; Lectura: 2 min</span>
+      </div>
+
+      <figure>
+        <img id="infografia-img" src="infografia.jpg" alt="Infografía del Castillo de Santa Bárbara como nueva residencia oficial de la Presidencia">
+        <figcaption><strong>Infografía oficial del proyecto.</strong> Vista aérea del Castillo de Santa Bárbara en el monte Benacantil con la distribución de dependencias presidenciales, helipuerto en la Ereta y acceso de seguridad desde el Postiguet.</figcaption>
+      </figure>
+
+      <div class="article-body">
+        <p>El Consejo de Ministros ha aprobado de urgencia en su sesión extraordinaria de este lunes el <strong>Real Decreto-ley 14/2026</strong>, por el que el <strong>Castillo de Santa Bárbara</strong>, en Alicante, pasa a convertirse en la nueva residencia oficial de la Presidencia del Gobierno de España. La medida, que ya ha sido publicada en una edición especial del Boletín Oficial del Estado (BOE), supone la pérdida de rango de sede gubernamental del Palacio de la Moncloa.</p>
+
+        <p>Según han confirmado fuentes gubernamentales, la decisión responde a la necesidad de <em>&ldquo;proteger el arraigo vecinal y evitar un desahucio administrativo&rdquo;</em> de los actuales ocupantes del complejo madrileño, quienes habían manifestado su deseo de permanecer en las instalaciones de forma indefinida. Ante el agotamiento de las vías ordinarias para prorrogar la estancia en Madrid, los servicios jurídicos del Ejecutivo han optado por reubicar la capitalidad administrativa de la Presidencia en la fortaleza alicantina.</p>
+
+        <h2>Adaptación logística y ahorro energético</h2>
+        <p>El texto legal contempla una partida presupuestaria inmediata para acondicionar las dependencias superiores del castillo. Entre las actuaciones previstas destacan la instalación de un helipuerto en la zona del Parque de la Ereta y la reserva exclusiva del ascensor de la playa del Postiguet para el acceso de altas autoridades y escoltas.</p>
+
+        <p>Desde el Ministerio de la Presidencia se defiende el traslado alegando motivos de eficiencia: el clima mediterráneo permitiría reducir en torno a un 40% la factura de climatización durante los meses de invierno, además de ofrecer <em>&ldquo;un entorno mucho más favorable para la diplomacia bilateral&rdquo;</em> con los socios europeos.</p>
+
+        <h2>Restricciones al turismo y reacciones locales</h2>
+        <p>La entrada en vigor del decreto ha generado una inmediata expectación en Alicante. Las autoridades locales han solicitado una reunión con la Delegación del Gobierno para esclarecer cómo afectará la nueva condición de zona de alta seguridad a las visitas turísticas y a la celebración de las Hogueras de San Juan en el entorno del monte Benacantil.</p>
+
+        <p>Por su parte, los vecinos de las inmediaciones de La Moncloa en Madrid han recibido el anuncio con incredulidad, a la espera de que el Ejecutivo aclare qué uso civil tendrá el histórico palacio una vez se complete el traslado del personal administrativo.</p>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" onclick="document.getElementById('modal').style.display='flex'">Ver comunicado oficial</button>
+        <a class="btn btn-wp" id="wp-share" href="#" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+      </div>
+
+      <div class="tags">
+        <strong>Temas:</strong> Gobierno de España &bull; Alicante &bull; Castillo de Santa Bárbara &bull; Presidencia
+      </div>
+    </article>
+
+    <aside>
+      <div class="card">
+        <h3>Lo más leído</h3>
+        <ul class="trending">
+          <li><span>1</span>Alicante estudia habilitar un menú oficial de &ldquo;Arroz a banda de Estado&rdquo; para las cumbres europeas</li>
+          <li><span>2</span>El ascensor del Postiguet estrenará tornos con reconocimiento facial para comitivas</li>
+          <li><span>3</span>Vecinos de Moncloa proponen convertir el palacio en un parque acuático municipal</li>
+          <li><span>4</span>Meteorología garantiza &ldquo;buen ambiente diplomático&rdquo; con 19 grados en la explanada</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    &copy; 2026 EL MEDITERRÁNEO &mdash; Edición Especial
+  </footer>
+
+  <div class="modal-backdrop" id="modal" onclick="if(event.target===this)this.style.display='none'">
+    <div class="modal">
+      <h2>&iexcl;INOCENTE, INOCENTE!</h2>
+      <p>&iexcl;Feliz D&iacute;a de los Santos Inocentes! Esta noticia es completamente ficticia y forma parte de una broma del 28 de diciembre.</p>
+      <button class="btn btn-primary" onclick="document.getElementById('modal').style.display='none'">Cerrar</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const shareBtn = document.getElementById('wp-share');
+      const text = 'ÚLTIMA HORA | El Gobierno declara el Castillo de Santa Bárbara nueva residencia oficial de la Presidencia y sustituye a La Moncloa: ' + window.location.href;
+      shareBtn.href = 'https://wa.me/?text=' + encodeURIComponent(text);
+    })();
+  </script>
+</body>
+</html>
